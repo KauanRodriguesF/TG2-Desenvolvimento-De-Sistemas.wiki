@@ -37,7 +37,7 @@ Dessa forma, conseguimos construir um modelo mais completo, que atende tanto às
 
 ## 💻 Página de Login - PrimeFlix
 
-![image](https://github.com/user-attachments/assets/df767e54-ce4f-46d2-b80f-8b3fff2609df)
+![image](https://github.com/user-attachments/assets/3c5ad3e8-e1d3-4082-81f1-e1b5a7794534)
 
 ## 🎯 Objetivo Geral  
 A página de login foi projetada para permitir que os usuários acessem suas contas de forma **segura** e **eficiente**, oferecendo opções claras para novos usuários e clientes. A interface é limpa e focada na usabilidade, priorizando a experiência do usuário.
@@ -72,7 +72,7 @@ A página de login foi projetada para permitir que os usuários acessem suas con
 
 ## 💼 Página de Login para Clientes - PrimeFlix
 
-![image](https://github.com/user-attachments/assets/70c0156e-75f4-4cf2-a6c5-eb278e5a64b9)
+![image](https://github.com/user-attachments/assets/eae7ca95-bdde-45ac-8be8-f853e8653db2)
 
 ## 🎯 Objetivo Geral  
 Permitir que **clientes** (produtores ou anunciantes) acessem a plataforma de forma segura e direcionada para suas necessidades específicas.
@@ -99,7 +99,7 @@ Permitir que **clientes** (produtores ou anunciantes) acessem a plataforma de fo
 
 ## 🏠 Página Inicial - Catálogo de Conteúdo - PrimeFlix
 
-![image](https://github.com/user-attachments/assets/d29e5ff7-7085-431c-b40e-ca906b64e089)
+![image](https://github.com/user-attachments/assets/d6a611ef-e599-464c-8394-a860319fb8bc)
 
 ## 🎯 Objetivo Geral  
 Apresentar o catálogo de conteúdos disponíveis na plataforma, organizados por gêneros, para facilitar a navegação e escolha do usuário.
@@ -126,7 +126,7 @@ Apresentar o catálogo de conteúdos disponíveis na plataforma, organizados por
 
 ## 🎥 Página de Detalhes do Filme - PrimeFlix
 
-![image](https://github.com/user-attachments/assets/a89d8ec6-4024-4ced-ac6d-27db869798e8)
+![image](https://github.com/user-attachments/assets/b676188c-cb62-4d95-a767-947ceb78f45f)
 
 ## 🎯 Objetivo Geral  
 Fornecer informações detalhadas sobre um filme específico, incluindo descrição, ano de lançamento e produtora.
@@ -149,7 +149,7 @@ Fornecer informações detalhadas sobre um filme específico, incluindo descriç
 
 ## 📺 Página de Detalhes da Série - PrimeFlix
 
-![image](https://github.com/user-attachments/assets/d37112dd-6998-4c1f-b709-0acd418cb92f)
+![image](https://github.com/user-attachments/assets/a24eb1c2-3395-4ab8-9975-4ea2ad4b56cf)
 
 ## 🎯 Objetivo Geral  
 Fornecer informações detalhadas sobre uma série específica, incluindo temporadas, episódios, descrição, ano de lançamento e produtora.
@@ -176,7 +176,7 @@ Fornecer informações detalhadas sobre uma série específica, incluindo tempor
 
 ## 🤝 Página de Parceiros - PrimeFlix
 
-![image](https://github.com/user-attachments/assets/26a226bc-4bb2-449a-9f6e-f81ac70094cc)
+![image](https://github.com/user-attachments/assets/cbe612a6-63c8-4645-b64d-bcf9baac2f19)
 
 ## 🎯 Objetivo Geral  
 Permitir que empresas parceiras enviem propostas de parceria ou propagandas para análise e integração na plataforma.
@@ -199,7 +199,7 @@ Permitir que empresas parceiras enviem propostas de parceria ou propagandas para
 
 ## 🎛️ Página de Painel do Cliente - PrimeFlix
 
-![image](https://github.com/user-attachments/assets/e0026f05-80ed-4131-b930-f3c4e4c09635)
+![image](https://github.com/user-attachments/assets/838304f2-5bf0-4ac4-94a1-d7439b3bf937)
 
 ## 🎯 Objetivo Geral  
 Oferecer aos clientes (produtores) uma visão geral das funcionalidades disponíveis para gerenciar seu conteúdo e performance na plataforma.
