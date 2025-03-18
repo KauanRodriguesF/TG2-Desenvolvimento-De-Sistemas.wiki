@@ -35,3 +35,33 @@ Dessa forma, conseguimos construir um modelo mais completo, que atende tanto às
 
 Prototipação
 
+### **Tela de Login – PrimeFlix**
+![image](https://github.com/user-attachments/assets/df767e54-ce4f-46d2-b80f-8b3fff2609df)
+
+🧭 Objetivo da Tela
+Permitir que usuários façam login na plataforma PrimeFlix com e-mail e senha, além de oferecer caminhos para novos cadastros ou acesso específico para clientes (produtores de conteúdo).
+
+🔍 Elementos e Interações
+🖼️ Layout Geral
+Fundo com gradiente azul escuro, transmitindo um ar moderno e tecnológico.
+Caixa centralizada com cantos arredondados que abriga os campos e ações principais.
+Logotipo PrimeFlix centralizado no topo da caixa, com destaque na palavra “Flix” em azul, reforçando a identidade visual da marca.
+📩 Campo de E-mail
+Campo de texto com o placeholder: Email.
+Permite que o usuário insira seu e-mail cadastrado.
+🔒 Campo de Senha
+Campo de texto do tipo senha com o placeholder: Senha.
+Permite digitação oculta de caracteres.
+🔘 Botão Entrar
+Botão localizado abaixo dos campos de entrada.
+Ação esperada: autentica o usuário na plataforma.
+🆕 Link Primeira vez? Cadastre-se
+Redireciona o usuário para a tela de cadastro de novos usuários comuns.
+🧑‍💼 Link Clique aqui se for cliente
+Redireciona o usuário para uma interface voltada a clientes/produtores de conteúdo.
+🧠 Resumo da Experiência do Usuário (UX)
+A tela oferece uma experiência direta e amigável, com elementos visuais que reforçam a marca e clareza nos caminhos disponíveis para diferentes perfis de usuário, sem distrações desnecessárias.
+
+
+
+
