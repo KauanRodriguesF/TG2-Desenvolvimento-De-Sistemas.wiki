@@ -1,4 +1,4 @@
-## **PrimeFlix**
+## **PrimeFlix 🚀**
 
 ### **1. Base de Referência**
 
