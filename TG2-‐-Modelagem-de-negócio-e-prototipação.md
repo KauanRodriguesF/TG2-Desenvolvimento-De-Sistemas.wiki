@@ -2,13 +2,13 @@
 
 ## **PrimeFlix**
 
-### **🔍 1. Base de Referência**
+### **1. Base de Referência**
 
 📌 Utilizamos um modelo extraído de uma prova antiga sobre um serviço de streaming como base para estruturar o núcleo do sistema. Esse modelo inicial já continha entidades fundamentais como "Conta", "Usuário", "Streaming", "Filme", "Série", "Temporada" e "Episódio". Além disso, apresentava algumas relações básicas entre essas entidades, definindo como elas interagem dentro do sistema.
 
 ![image](https://github.com/user-attachments/assets/a3394502-8849-4684-9e1d-9f46900942fc)
 
-### **🚀 2. Expansão Baseada em Casos de Uso**
+### **2. Expansão Baseada em Casos de Uso**
 
 Após definir o core do sistema, expandimos a modelagem com base nos casos de uso identificados para os diferentes atores envolvidos no negócio. Utilizamos os seguintes papéis para definir novas entidades e relações:
 
@@ -20,7 +20,7 @@ Após definir o core do sistema, expandimos a modelagem com base nos casos de us
 ![image](https://github.com/user-attachments/assets/2afbabd2-eb61-4eb0-9f2d-1926aef9e681)
 
 
-### **🔧 3. Adaptação e Modificações**
+### **3. Adaptação e Modificações**
 
 Com base nesses casos de uso, realizamos as seguintes modificações no modelo original:
 
