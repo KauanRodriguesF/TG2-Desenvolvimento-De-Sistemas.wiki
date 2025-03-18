@@ -1,6 +1,6 @@
 ## **PrimeFlix 🚀**
 
-### **Modelo de Domínio**
+### **| Modelo de Domínio |**
 
 ### **1. Base de Referência**
 
@@ -33,7 +33,7 @@ Dessa forma, conseguimos construir um modelo mais completo, que atende tanto às
 
 ![image](https://github.com/user-attachments/assets/0ff68f37-fb35-471c-ac84-974485639346)
 
-### **Prototipação**
+### **| Prototipação |**
 
 ![image](https://github.com/user-attachments/assets/df767e54-ce4f-46d2-b80f-8b3fff2609df)
 
