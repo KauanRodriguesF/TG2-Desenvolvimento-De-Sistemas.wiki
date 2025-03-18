@@ -74,3 +74,25 @@ A página de login foi projetada para permitir que os usuários acessem suas con
 
 ## Considerações Finais
 A página de login foi projetada para ser **intuitiva** e **segura**, garantindo que os usuários possam acessar suas contas com facilidade. Além disso, oferece caminhos claros para novos usuários e clientes, como produtores e anunciantes.
+
+![image](https://github.com/user-attachments/assets/70c0156e-75f4-4cf2-a6c5-eb278e5a64b9)
+login cliente
+
+![image](https://github.com/user-attachments/assets/26a226bc-4bb2-449a-9f6e-f81ac70094cc)
+entrada
+
+![image](https://github.com/user-attachments/assets/d29e5ff7-7085-431c-b40e-ca906b64e089)
+dentro filme
+
+![image](https://github.com/user-attachments/assets/a89d8ec6-4024-4ced-ac6d-27db869798e8)
+dentro serie
+
+![image](https://github.com/user-attachments/assets/d37112dd-6998-4c1f-b709-0acd418cb92f)
+parceiros
+
+![image](https://github.com/user-attachments/assets/e0026f05-80ed-4131-b930-f3c4e4c09635)
+clientes
+
+
+
+
