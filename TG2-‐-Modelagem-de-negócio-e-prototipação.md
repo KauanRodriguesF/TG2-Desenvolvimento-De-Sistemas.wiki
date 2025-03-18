@@ -1,5 +1,3 @@
-# **TG2 - Modelagem de negócio e prototipação**
-
 ## **PrimeFlix**
 
 ### **1. Base de Referência**
