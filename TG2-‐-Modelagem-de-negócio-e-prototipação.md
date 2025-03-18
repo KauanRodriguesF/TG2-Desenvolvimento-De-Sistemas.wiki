@@ -35,7 +35,7 @@ Dessa forma, conseguimos construir um modelo mais completo, que atende tanto às
 
 ### **| Prototipação |**
 
-## Página de Login - PrimeFlix
+## 💻 Página de Login - PrimeFlix
 
 ## Objetivo Geral
 A página de login foi projetada para permitir que os usuários acessem suas contas de forma **segura** e **eficiente**, oferecendo opções claras para novos usuários e clientes. A interface é limpa e focada na usabilidade, priorizando a experiência do usuário.
