@@ -1,5 +1,7 @@
 ## **PrimeFlix 🚀**
 
+Modelo de Domínio
+
 ### **1. Base de Referência**
 
 📌 Utilizamos um modelo extraído de uma prova antiga sobre um serviço de streaming como base para estruturar o núcleo do sistema. Esse modelo inicial já continha entidades fundamentais como "Conta", "Usuário", "Streaming", "Filme", "Série", "Temporada" e "Episódio". Além disso, apresentava algumas relações básicas entre essas entidades, definindo como elas interagem dentro do sistema.
@@ -30,4 +32,6 @@ Com base nesses casos de uso, realizamos as seguintes modificações no modelo o
 Dessa forma, conseguimos construir um modelo mais completo, que atende tanto às necessidades técnicas quanto aos requisitos de negócio, garantindo uma visão clara das interações dentro da plataforma de streaming. 🎥🎞️
 
 ![image](https://github.com/user-attachments/assets/0ff68f37-fb35-471c-ac84-974485639346)
+
+Prototipação
 
