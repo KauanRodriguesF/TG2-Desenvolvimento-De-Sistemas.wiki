@@ -221,7 +221,16 @@ Oferecer aos clientes (produtores) uma visão geral das funcionalidades disponí
 
 ---
 
-https://www.figma.com/proto/Sp6FObAVOd66wB5wIgXqoQ/Untitled?node-id=1-3&p=f&t=mgYHZaDe6RUzbjSE-1&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=1%3A3
+---
+
+## 🌐 Acesse o Protótipo Interativo
+
+Você pode **navegar pelas telas** do projeto e explorar todas as funcionalidades através do protótipo interativo no Figma clicando no link abaixo:
+
+🔗 [Clique aqui para abrir o protótipo no Figma](https://www.figma.com/proto/Sp6FObAVOd66wB5wIgXqoQ/Untitled?node-id=1-3&starting-point-node-id=1%3A3&t=zAAtEc8QdGy5fEAD-1)
+
+---
+
 
 
 
