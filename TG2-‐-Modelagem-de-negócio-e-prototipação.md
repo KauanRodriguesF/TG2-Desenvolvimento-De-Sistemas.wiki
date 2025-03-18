@@ -35,47 +35,42 @@ Dessa forma, conseguimos construir um modelo mais completo, que atende tanto às
 
 Prototipação
 
-### **Tela de Login – PrimeFlix**
 ![image](https://github.com/user-attachments/assets/df767e54-ce4f-46d2-b80f-8b3fff2609df)
 
-Página de Login
-Principais Elementos e Objetivos
-A página de login da PrimeFlix é projetada para oferecer uma experiência simples e intuitiva aos usuários, permitindo que eles acessem suas contas de forma rápida e segura. Abaixo estão os principais elementos e seus objetivos:
+# Página de Login - PrimeFlix
 
-Campo de Email
+## Objetivo Geral
+A página de login foi projetada para permitir que os usuários acessem suas contas de forma **segura** e **eficiente**, oferecendo opções claras para novos usuários e clientes. A interface é limpa e focada na usabilidade, priorizando a experiência do usuário.
 
-Objetivo: Permite que o usuário insira seu endereço de email cadastrado para iniciar o processo de login.
+---
 
-Descrição: Um campo de texto claro e destacado, com o placeholder "Email", para guiar o usuário.
+## Principais Elementos e Objetivos
 
-Campo de Senha
+### 1. Campo de Email
+- **Objetivo**: Permitir que o usuário insira seu endereço de email cadastrado.
+- **Descrição**: Campo de texto com placeholder "Email" para guiar o usuário.
 
-Objetivo: Solicita que o usuário insira sua senha para autenticação.
+### 2. Campo de Senha
+- **Objetivo**: Solicitar a senha do usuário para autenticação.
+- **Descrição**: Campo de texto seguro (com ocultação de caracteres).
 
-Descrição: Um campo de texto seguro (com ocultação de caracteres) para proteger a privacidade do usuário.
+### 3. Botão "Entrar"
+- **Objetivo**: Confirmar as credenciais e redirecionar para a página inicial.
+- **Descrição**: Botão de ação primária, destacado visualmente.
 
-Botão "Entrar"
+### 4. Link "Primeira vez? Cadastre-se"
+- **Objetivo**: Direcionar novos usuários para a página de cadastro.
+- **Descrição**: Texto clicável com destaque visual.
 
-Objetivo: Confirma as credenciais inseridas e redireciona o usuário para a página inicial da plataforma.
+### 5. Link "Clique aqui se for cliente"
+- **Objetivo**: Oferecer acesso diferenciado para clientes (produtores/anunciantes).
+- **Descrição**: Texto clicável que redireciona para uma área específica.
 
-Descrição: Um botão de ação primária, destacado visualmente, para facilitar o acesso.
+### 6. Texto "Esqueci a senha"
+- **Objetivo**: Indicar uma futura funcionalidade de recuperação de senha.
+- **Descrição**: Texto simples, sem funcionalidade ativa nesta versão.
 
-Link "Primeira vez? Cadastre-se"
+---
 
-Objetivo: Direciona novos usuários para a página de cadastro, onde podem criar uma conta na PrimeFlix.
-
-Descrição: Um texto clicável, com destaque visual, para incentivar a criação de novas contas.
-
-Link "Clique aqui se for cliente"
-
-Objetivo: Oferece uma opção para clientes (produtores ou anunciantes) acessarem uma área específica da plataforma.
-
-Descrição: Um texto clicável que redireciona para uma página de login diferenciada para clientes.
-
-Texto "Esqueci a senha"
-
-Objetivo: Fornece uma opção para usuários que não conseguem acessar suas contas devido à perda de senha.
-
-Descrição: Um texto simples, sem funcionalidade adicional nesta versão, mas que pode ser expandido no futuro para incluir um fluxo de recuperação de senha.
-
-
+## Considerações Finais
+A página de login foi projetada para ser **intuitiva** e **segura**, garantindo que os usuários possam acessar suas contas com facilidade. Além disso, oferece caminhos claros para novos usuários e clientes, como produtores e anunciantes.
