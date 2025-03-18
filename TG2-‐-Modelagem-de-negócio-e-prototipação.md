@@ -35,9 +35,7 @@ Dessa forma, conseguimos construir um modelo mais completo, que atende tanto às
 
 ### **| Prototipação |**
 
-![image](https://github.com/user-attachments/assets/df767e54-ce4f-46d2-b80f-8b3fff2609df)
-
-# Página de Login - PrimeFlix
+## Página de Login - PrimeFlix
 
 ## Objetivo Geral
 A página de login foi projetada para permitir que os usuários acessem suas contas de forma **segura** e **eficiente**, oferecendo opções claras para novos usuários e clientes. A interface é limpa e focada na usabilidade, priorizando a experiência do usuário.
@@ -70,6 +68,10 @@ A página de login foi projetada para permitir que os usuários acessem suas con
 
 ## Considerações Finais
 A página de login foi projetada para ser **intuitiva** e **segura**, garantindo que os usuários possam acessar suas contas com facilidade. Além disso, oferece caminhos claros para novos usuários e clientes, como produtores e anunciantes.
+
+![image](https://github.com/user-attachments/assets/df767e54-ce4f-46d2-b80f-8b3fff2609df)
+
+
 
 ---
 
