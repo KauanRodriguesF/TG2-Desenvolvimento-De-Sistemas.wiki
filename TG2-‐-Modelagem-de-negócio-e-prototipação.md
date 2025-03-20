@@ -24,8 +24,8 @@ Após definir o core do sistema, expandimos a modelagem com base nos casos de us
 
 Com base nesses casos de uso, realizamos as seguintes modificações no modelo original:
 
-- ✅ Inclusão da entidade "PrimeFlix" (ou equivalente) como plataforma de Streaming, representando a empresa que oferece os serviços aos usuários.
-- ✅ Criação da entidade "Anunciante" e "Gerenciador", permitindo a modelagem de campanhas publicitárias e o monitoramento de performance.
+- ✅ Criação da entidade "Anunciante" e "Anúncio" permitindo a modelagem de campanhas publicitárias 
+- ✅ Criação da entidade "Gerenciador" e "Relatório de Desempenho" permitindo monitorar a performance dos anúncios e contéudos publicados.
 - ✅ Definição da entidade "Cliente (Produtor)", representando empresas que produzem conteúdo para a plataforma.
 - ✅ Adaptação das relações entre os elementos, garantindo que o fluxo de informações entre produtores, anunciantes e usuários esteja devidamente representado.
 
