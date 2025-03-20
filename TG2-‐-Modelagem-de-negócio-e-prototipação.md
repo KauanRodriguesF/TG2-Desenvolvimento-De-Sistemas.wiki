@@ -31,7 +31,7 @@ Com base nesses casos de uso, realizamos as seguintes modificações no modelo o
 
 Dessa forma, conseguimos construir um modelo mais completo, que atende tanto às necessidades técnicas quanto aos requisitos de negócio, garantindo uma visão clara das interações dentro da plataforma de streaming. 🎥🎞️
 
-![image](https://github.com/user-attachments/assets/0ff68f37-fb35-471c-ac84-974485639346)
+![Diagrama TG2 Corrigido](https://github.com/user-attachments/assets/d7b90a9b-575e-4b3a-b857-75420b76739a)
 
 ### **| Prototipação |**
 
